@@ -2,12 +2,60 @@
   "name": "Personal Repository",
   "payloads": [
     {
+      "id": "3sxope-presence5",
+      "name": "presence5",
+      "description": "PlayStation5 Discord RPC payload and client",
+      "filename": "presence.elf",
+      "version": "1.0.2",
+      "url": "https://github.com/3SXOPE/presence5/releases/download/v1.0.2/presence.elf"
+    },
+    {
       "id": "atreus04-gg-ps5tailscale",
       "name": "ps5tailscale",
       "description": "PS5 instance of tailscale",
       "filename": "ps5tailscale-v1.0.3.elf",
       "version": "1.0.3-beta",
       "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf"
+    },
+    {
+      "id": "devchmod-titan-core",
+      "name": "TITAN-CORE",
+      "description": "PS5 game workspace with native FPKG mounting, USB installation, live diagnostics and a multilingual web interface.",
+      "filename": "TITAN-CORE-v1.0.elf",
+      "version": "1.0.0",
+      "url": "https://github.com/devchmod/TITAN-CORE/releases/download/v1.0.0/TITAN-CORE-v1.0.elf"
+    },
+    {
+      "id": "drakmor-nanodns",
+      "name": "nanoDNS",
+      "description": "Playstation 4/5 DNS proxy server",
+      "filename": "nanodns.elf",
+      "version": "0.4",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf"
+    },
+    {
+      "id": "drakmor-shadowmountplus",
+      "name": "ShadowMountPlus",
+      "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
+      "filename": "shadowmountplus.elf",
+      "version": "1.7beta12",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf"
+    },
+    {
+      "id": "earthonion-remoteplay_unlock",
+      "name": "remoteplay_unlock",
+      "description": "",
+      "filename": "remoteplay_unlock.elf",
+      "version": "latest",
+      "url": "https://github.com/earthonion/remoteplay_unlock/releases/download/latest/remoteplay_unlock.elf"
+    },
+    {
+      "id": "echostretch-kstuff-lite",
+      "name": "kstuff-lite",
+      "description": "",
+      "filename": "kstuff.elf",
+      "version": "1.11",
+      "url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf"
     },
     {
       "id": "felipemelchior-driftcheck5",
@@ -18,6 +66,22 @@
       "url": "https://github.com/felipemelchior/driftcheck5/releases/download/01.000.000/DriftCheck.elf"
     },
     {
+      "id": "itsplk-ps5-webkit-autoloader",
+      "name": "ps5-webkit-autoloader",
+      "description": "An automated payload loader for exploited PS5 consoles",
+      "filename": "webkit-autoloader-installer_v0.8.4.elf",
+      "version": "0.8.4",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf"
+    },
+    {
+      "id": "knutwurst-ps5-patchdl",
+      "name": "ps5-patchdl",
+      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
+      "filename": "patchdl_0.3.13.elf",
+      "version": "0.3.13",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf"
+    },
+    {
       "id": "notmaj0r-prosperomgr",
       "name": "ProsperoMgr",
       "description": "All-In-One manager for your PS5!",
@@ -26,12 +90,36 @@
       "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf"
     },
     {
+      "id": "owendswang-ps5-web-file-manager",
+      "name": "ps5-web-file-manager",
+      "description": "A file manager for PS5 with a web UI.",
+      "filename": "web-file-mgr-v1.15.elf",
+      "version": "1.15",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf"
+    },
+    {
+      "id": "phantomptr-ps5upload",
+      "name": "ps5upload",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "filename": "ps5upload-12.6.37.elf",
+      "version": "12.6.37",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.37/ps5upload-12.6.37.elf"
+    },
+    {
       "id": "porhe911-app-title",
       "name": "App-Title",
       "description": "Standalone PS5 ELF payload for game and application title IDs, configurable placement and colours, and a Media settings shortcut.",
       "filename": "App_Title_v0.2.17.elf",
       "version": "0.2.17",
       "url": "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.elf"
+    },
+    {
+      "id": "ps5-payload-dev-klogsrv",
+      "name": "klogsrv",
+      "description": "A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232",
+      "filename": "klogsrv-ps5.elf",
+      "version": "0.9",
+      "url": "https://github.com/ps5-payload-dev/klogsrv/releases/download/v0.9/klogsrv-ps5.elf"
     },
     {
       "id": "stonedmodder-prospero-menu",

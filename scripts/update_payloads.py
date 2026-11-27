@@ -70,13 +70,29 @@ def build_entry(owner: str, repo: str) -> dict | None:
     try:
         release = gh_get(f"/repos/{owner}/{repo}/releases/latest")
     except NotFound:
-        print(f"::warning::{owner}/{repo}: no published release")
-        return None
+        releases = gh_get(f"/repos/{owner}/{repo}/releases")
+        valid_releases = [
+            r for r in (releases if isinstance(releases, list) else [])
+            if any(a.get("name", "").lower().endswith(EXTENSIONS) for a in r.get("assets", []))
+        ]
+        release = next(
+            (r for r in valid_releases if r.get("tag_name") == "latest"),
+            valid_releases[0] if valid_releases else None,
+        )
+        if not release:
+            print(f"::warning::{owner}/{repo}: no published release")
+            return None
 
+    assets = [
+        a for a in release.get("assets", [])
+        if a.get("name", "").lower().endswith(EXTENSIONS)
+    ]
     asset = next(
-        (a for a in release.get("assets", [])
-         if a.get("name", "").lower().endswith(EXTENSIONS)),
-        None,
+        (a for a in assets if "ps5" in a.get("name", "").lower()),
+        next(
+            (a for a in assets if "ps4" not in a.get("name", "").lower()),
+            assets[0] if assets else None,
+        ),
     )
     if asset is None:
         print(f"::warning::{owner}/{repo}: release {release.get('tag_name')} has no .elf/.bin asset")
