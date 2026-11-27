@@ -66,6 +66,22 @@
       "url": "https://github.com/felipemelchior/driftcheck5/releases/download/01.000.000/DriftCheck.elf"
     },
     {
+      "id": "hsgod-ps5-fpsunlocker-gta6",
+      "name": "ps5-fpsunlocker-gta6",
+      "description": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5",
+      "filename": "GTAVI.UnlockFPS_v1.15.elf",
+      "version": "1.15",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.15/GTAVI.UnlockFPS_v1.15.elf"
+    },
+    {
+      "id": "illusionyy-ps-patch-system",
+      "name": "ps-patch-system",
+      "description": "App patching system for PS4/PS5",
+      "filename": "patch-bundle-prospero.elf",
+      "version": "38108724867",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-prospero.elf"
+    },
+    {
       "id": "itsplk-ps5-webkit-autoloader",
       "name": "ps5-webkit-autoloader",
       "description": "An automated payload loader for exploited PS5 consoles",
@@ -152,6 +168,14 @@
       "filename": "Prefbar_V0.3.1.elf",
       "version": "0.3.1",
       "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf"
+    },
+    {
+      "id": "zizc3-vi-patch",
+      "name": "VI-Patch",
+      "description": "VI patches for PS5",
+      "filename": "vi-patch.elf",
+      "version": "1.3.1",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.3.1/vi-patch.elf"
     }
   ]
 }

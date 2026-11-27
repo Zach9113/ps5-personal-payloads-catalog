@@ -90,8 +90,14 @@ def build_entry(owner: str, repo: str) -> dict | None:
     asset = next(
         (a for a in assets if "ps5" in a.get("name", "").lower()),
         next(
-            (a for a in assets if "ps4" not in a.get("name", "").lower()),
-            assets[0] if assets else None,
+            (a for a in assets if "prospero" in a.get("name", "").lower() and "loader" not in a.get("name", "").lower()),
+            next(
+                (a for a in assets if "prospero" in a.get("name", "").lower()),
+                next(
+                    (a for a in assets if "ps4" not in a.get("name", "").lower() and "orbis" not in a.get("name", "").lower()),
+                    assets[0] if assets else None,
+                ),
+            ),
         ),
     )
     if asset is None:
