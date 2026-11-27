@@ -122,6 +122,14 @@
       "url": "https://github.com/ps5-payload-dev/klogsrv/releases/download/v0.9/klogsrv-ps5.elf"
     },
     {
+      "id": "roieeedouek-torbox-ps5",
+      "name": "torbox-ps5",
+      "description": "TorBox and Real-Debrid browser and downloader for jailbroken PS5 (web UI, multi-connection downloads, resume)",
+      "filename": "torbox-ps5.elf",
+      "version": "1.0.0",
+      "url": "https://github.com/roieeedouek/torbox-ps5/releases/download/v1.0.0/torbox-ps5.elf"
+    },
+    {
       "id": "stonedmodder-prospero-menu",
       "name": "Prospero-Menu",
       "description": "Community expandable overlay system for homebrewed PS5",
