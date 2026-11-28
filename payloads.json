@@ -117,9 +117,9 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-12.6.44.elf",
-      "version": "12.6.44",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.44/ps5upload-12.6.44.elf"
+      "filename": "ps5upload-12.6.45.elf",
+      "version": "12.6.45",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.45/ps5upload-12.6.45.elf"
     },
     {
       "id": "porhe911-app-title",
@@ -182,8 +182,8 @@
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.4",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.4/vi-patch.elf"
+      "version": "1.5",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.5/vi-patch.elf"
     }
   ]
 }
