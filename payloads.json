@@ -138,6 +138,14 @@
       "url": "https://github.com/ps5-payload-dev/klogsrv/releases/download/v0.9/klogsrv-ps5.elf"
     },
     {
+      "id": "ps5-payload-dev-shsrv",
+      "name": "shsrv",
+      "description": "A simple telnet-like shell server for jailbroken PS5s that accepts connections on port 2323",
+      "filename": "shsrv-ps5.elf",
+      "version": "0.20",
+      "url": "https://github.com/ps5-payload-dev/shsrv/releases/download/v0.20/shsrv-ps5.elf"
+    },
+    {
       "id": "roieeedouek-torbox-ps5",
       "name": "torbox-ps5",
       "description": "TorBox and Real-Debrid browser and downloader for jailbroken PS5 (web UI, multi-connection downloads, resume)",
