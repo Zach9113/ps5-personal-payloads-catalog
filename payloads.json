@@ -68,7 +68,7 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "description": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5 [.elf]",
+      "description": "Unlock FPS on Vice City for jailbroken PS5 [.elf]",
       "filename": "GTAVI.UnlockFPS_v1.18.elf",
       "version": "1.18",
       "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf"
@@ -117,9 +117,9 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.0.4.elf",
-      "version": "13.0.4",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.4/ps5upload-13.0.4.elf"
+      "filename": "ps5upload-13.0.5.elf",
+      "version": "13.0.5",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.5/ps5upload-13.0.5.elf"
     },
     {
       "id": "porhe911-app-title",
