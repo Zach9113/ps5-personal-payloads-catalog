@@ -18,14 +18,6 @@
       "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf"
     },
     {
-      "id": "devchmod-titan-core",
-      "name": "TITAN-CORE",
-      "description": "PS5 game workspace with native FPKG mounting, USB installation, live diagnostics and a multilingual web interface.",
-      "filename": "TITAN-CORE-v1.0.elf",
-      "version": "1.0.0",
-      "url": "https://github.com/devchmod/TITAN-CORE/releases/download/v1.0.0/TITAN-CORE-v1.0.elf"
-    },
-    {
       "id": "drakmor-nanodns",
       "name": "nanoDNS",
       "description": "Playstation 4/5 DNS proxy server",
@@ -190,8 +182,8 @@
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.7",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7/vi-patch.elf"
+      "version": "1.7.5",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7.5/vi-patch.elf"
     }
   ]
 }
