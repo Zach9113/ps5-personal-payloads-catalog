@@ -58,6 +58,14 @@
       "url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf"
     },
     {
+      "id": "echostretch-kstuff-ng",
+      "name": "kstuff-ng",
+      "description": "",
+      "filename": "kstuff.elf",
+      "version": "1.00",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+    },
+    {
       "id": "felipemelchior-driftcheck5",
       "name": "driftcheck5",
       "description": "Controller tester for jailbroken PS5",
@@ -117,9 +125,9 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.0.7.elf",
-      "version": "13.0.7",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-13.0.7.elf"
+      "filename": "ps5upload-13.0.9.elf",
+      "version": "13.0.9",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.9/ps5upload-13.0.9.elf"
     },
     {
       "id": "porhe911-app-title",
