@@ -82,6 +82,19 @@ def build_entry(owner: str, repo: str) -> dict | None:
         if not release:
             print(f"::warning::{owner}/{repo}: no published release")
             return None
+    else:
+        # GitHub's "latest" is whatever the maintainer marked, which can lag behind a newer
+        # stable release (kstuff-ng 1.01 was published without being marked latest).
+        # Prefer the most recently published non-draft, non-prerelease release with a payload.
+        releases = gh_get(f"/repos/{owner}/{repo}/releases")
+        newer = [
+            r for r in (releases if isinstance(releases, list) else [])
+            if not r.get("draft") and not r.get("prerelease")
+            and (r.get("published_at") or "") > (release.get("published_at") or "")
+            and any(a.get("name", "").lower().endswith(EXTENSIONS) for a in r.get("assets", []))
+        ]
+        if newer:
+            release = max(newer, key=lambda r: r.get("published_at") or "")
 
     assets = [
         a for a in release.get("assets", [])
