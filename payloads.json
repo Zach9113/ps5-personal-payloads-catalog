@@ -68,10 +68,10 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "description": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
-      "filename": "GTAVI.UnlockFPS_v1.30.elf",
-      "version": "1.30",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf"
+      "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "filename": "GTAVI.UnlockFPS_v1.32.elf",
+      "version": "1.32",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf"
     },
     {
       "id": "illusionyy-ps-patch-system",
@@ -117,9 +117,9 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.0.17.elf",
-      "version": "13.0.17",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf"
+      "filename": "ps5upload-13.0.20.elf",
+      "version": "13.0.20",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.20/ps5upload-13.0.20.elf"
     },
     {
       "id": "porhe911-app-title",
@@ -182,8 +182,8 @@
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.9",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf"
+      "version": "1.9.1",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf"
     }
   ]
 }
