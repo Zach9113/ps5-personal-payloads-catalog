@@ -54,8 +54,8 @@
       "name": "kstuff-ng",
       "description": "",
       "filename": "kstuff.elf",
-      "version": "1.01",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.01/kstuff.elf"
+      "version": "1.02",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf"
     },
     {
       "id": "felipemelchior-driftcheck5",
@@ -117,9 +117,9 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.0.16.elf",
-      "version": "13.0.16",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/ps5upload-13.0.16.elf"
+      "filename": "ps5upload-13.0.17.elf",
+      "version": "13.0.17",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf"
     },
     {
       "id": "porhe911-app-title",
