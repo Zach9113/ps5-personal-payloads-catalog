@@ -62,8 +62,8 @@
       "name": "ps5-discord-ng",
       "description": "Native Discord enabler for Jailbroken PS5s",
       "filename": "ps5-discord-ng.elf",
-      "version": "26.12.5a-beta",
-      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.5a-beta/ps5-discord-ng.elf"
+      "version": "26.12.5b-beta",
+      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.5b-beta/ps5-discord-ng.elf"
     },
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
@@ -117,9 +117,9 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.1.6.elf",
-      "version": "13.1.6",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/ps5upload-13.1.6.elf"
+      "filename": "ps5upload-13.1.7.elf",
+      "version": "13.1.7",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf"
     },
     {
       "id": "porhe911-app-title",
