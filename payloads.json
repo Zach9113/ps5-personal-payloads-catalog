@@ -66,6 +66,14 @@
       "url": "https://github.com/felipemelchior/driftcheck5/releases/download/01.000.000/DriftCheck.elf"
     },
     {
+      "id": "geodox-ps5-discord-ng",
+      "name": "ps5-discord-ng",
+      "description": "Native Discord enabler for Jailbroken PS5s",
+      "filename": "ps5-discord-ng.elf",
+      "version": "26.12.4c-beta",
+      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.4c-beta/ps5-discord-ng.elf"
+    },
+    {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
       "description": "ViceTuner - Unlock FPS/FrameGen and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
