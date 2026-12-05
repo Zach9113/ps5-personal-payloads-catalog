@@ -2,14 +2,6 @@
   "name": "Personal Repository",
   "payloads": [
     {
-      "id": "3sxope-ps5-rich-presence-for-discord",
-      "name": "PS5-Rich-Presence-for-Discord",
-      "description": "PlayStation5 Discord RPC payload and client",
-      "filename": "ps5-rich-presence.elf",
-      "version": "1.0.4",
-      "url": "https://github.com/3SXOPE/PS5-Rich-Presence-for-Discord/releases/download/v1.0.4/ps5-rich-presence.elf"
-    },
-    {
       "id": "atreus04-gg-ps5tailscale",
       "name": "ps5tailscale",
       "description": "PS5 instance of tailscale",
