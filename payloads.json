@@ -2,36 +2,12 @@
   "name": "Personal Repository",
   "payloads": [
     {
-      "id": "atreus04-gg-ps5tailscale",
-      "name": "ps5tailscale",
-      "description": "PS5 instance of tailscale",
-      "filename": "ps5tailscale-v1.0.3.elf",
-      "version": "1.0.3-beta",
-      "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf"
-    },
-    {
       "id": "corgan2222-ps-export-bridge",
       "name": "ps-export-bridge",
       "description": "PS5 payload that exports live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus",
       "filename": "ps5-export-bridge.elf",
       "version": "0.48.0",
       "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.48.0/ps5-export-bridge.elf"
-    },
-    {
-      "id": "drakmor-nanodns",
-      "name": "nanoDNS",
-      "description": "Playstation 4/5 DNS proxy server",
-      "filename": "nanodns.elf",
-      "version": "0.4",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf"
-    },
-    {
-      "id": "drakmor-shadowmountplus",
-      "name": "ShadowMountPlus",
-      "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
-      "filename": "shadowmountplus.elf",
-      "version": "1.7beta12",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf"
     },
     {
       "id": "earthonion-remoteplay_unlock",
@@ -42,28 +18,12 @@
       "url": "https://github.com/earthonion/remoteplay_unlock/releases/download/latest/remoteplay_unlock.elf"
     },
     {
-      "id": "echostretch-kstuff-lite",
-      "name": "kstuff-lite",
-      "description": "",
-      "filename": "kstuff.elf",
-      "version": "1.11",
-      "url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf"
-    },
-    {
       "id": "echostretch-kstuff-ng",
       "name": "kstuff-ng",
       "description": "",
       "filename": "kstuff.elf",
       "version": "1.04",
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf"
-    },
-    {
-      "id": "felipemelchior-driftcheck5",
-      "name": "driftcheck5",
-      "description": "Controller tester for jailbroken PS5",
-      "filename": "DriftCheck.elf",
-      "version": "01.000.000",
-      "url": "https://github.com/felipemelchior/driftcheck5/releases/download/01.000.000/DriftCheck.elf"
     },
     {
       "id": "geodox-ps5-discord-ng",
@@ -74,76 +34,12 @@
       "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.5c-beta/ps5-discord-ng.elf"
     },
     {
-      "id": "hsgod-ps5-fpsunlocker-gta6",
-      "name": "ps5-fpsunlocker-gta6",
-      "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "filename": "ViceTuner_v2.1.0.elf",
-      "version": "2.1.0",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf"
-    },
-    {
-      "id": "illusionyy-ps-patch-system",
-      "name": "ps-patch-system",
-      "description": "App patching system for PS4/PS5",
-      "filename": "patch-bundle-prospero.elf",
-      "version": "38108724867",
-      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-prospero.elf"
-    },
-    {
-      "id": "itsplk-ps5-webkit-autoloader",
-      "name": "ps5-webkit-autoloader",
-      "description": "An automated payload loader for exploited PS5 consoles",
-      "filename": "webkit-autoloader-installer_v0.8.4.elf",
-      "version": "0.8.4",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf"
-    },
-    {
-      "id": "knutwurst-ps5-patchdl",
-      "name": "ps5-patchdl",
-      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "filename": "patchdl_0.3.13.elf",
-      "version": "0.3.13",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf"
-    },
-    {
-      "id": "notmaj0r-prosperomgr",
-      "name": "ProsperoMgr",
-      "description": "All-In-One manager for your PS5!",
-      "filename": "ProsperoMgr.elf",
-      "version": "1.2.1",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf"
-    },
-    {
-      "id": "owendswang-ps5-web-file-manager",
-      "name": "ps5-web-file-manager",
-      "description": "A file manager for PS5 with a web UI.",
-      "filename": "web-file-mgr-v1.15.elf",
-      "version": "1.15",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf"
-    },
-    {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.1.10.elf",
-      "version": "13.1.10",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf"
-    },
-    {
-      "id": "porhe911-app-title",
-      "name": "App-Title",
-      "description": "Standalone PS5 ELF payload for game and application title IDs, configurable placement and colours, and a Media settings shortcut.",
-      "filename": "App_Title_v0.2.17.elf",
-      "version": "0.2.17",
-      "url": "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.elf"
-    },
-    {
-      "id": "ps5-payload-dev-klogsrv",
-      "name": "klogsrv",
-      "description": "A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232",
-      "filename": "klogsrv-ps5.elf",
-      "version": "0.9",
-      "url": "https://github.com/ps5-payload-dev/klogsrv/releases/download/v0.9/klogsrv-ps5.elf"
+      "filename": "ps5upload-13.1.11.elf",
+      "version": "13.1.11",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/ps5upload-13.1.11.elf"
     },
     {
       "id": "ps5-payload-dev-shsrv",
@@ -160,30 +56,6 @@
       "filename": "torbox-ps5.elf",
       "version": "1.2.0",
       "url": "https://github.com/roieeedouek/torbox-ps5/releases/download/v1.2.0/torbox-ps5.elf"
-    },
-    {
-      "id": "stonedmodder-prospero-menu",
-      "name": "Prospero-Menu",
-      "description": "Community expandable overlay system for homebrewed PS5",
-      "filename": "ProsperoMenu.elf",
-      "version": "1.1.0",
-      "url": "https://github.com/StonedModder/Prospero-Menu/releases/download/v1.1.0/ProsperoMenu.elf"
-    },
-    {
-      "id": "tsuramatsu1-apr-emu-updater",
-      "name": "apr-emu-updater",
-      "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
-      "filename": "apr_emu_updater_v2.0.6.elf",
-      "version": "2.0.6",
-      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf"
-    },
-    {
-      "id": "x1nons-prefbar",
-      "name": "PrefBar",
-      "description": "Standalone PS5 Performance Overlay",
-      "filename": "Prefbar_V0.3.1.elf",
-      "version": "0.3.1",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf"
     },
     {
       "id": "zizc3-vi-patch",
