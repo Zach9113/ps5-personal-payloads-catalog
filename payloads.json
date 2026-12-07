@@ -10,6 +10,14 @@
       "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf"
     },
     {
+      "id": "corgan2222-ps-export-bridge",
+      "name": "ps-export-bridge",
+      "description": "PS5 payload that exports live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus",
+      "filename": "ps5-export-bridge.elf",
+      "version": "0.48.0",
+      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.48.0/ps5-export-bridge.elf"
+    },
+    {
       "id": "drakmor-nanodns",
       "name": "nanoDNS",
       "description": "Playstation 4/5 DNS proxy server",
