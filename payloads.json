@@ -30,8 +30,8 @@
       "name": "ps5-discord-ng",
       "description": "Native Discord enabler for Jailbroken PS5s",
       "filename": "ps5-discord-ng.elf",
-      "version": "26.12.8b-beta",
-      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.8b-beta/ps5-discord-ng.elf"
+      "version": "26.12.8c-beta",
+      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.8c-beta/ps5-discord-ng.elf"
     },
     {
       "id": "phantomptr-ps5upload",
