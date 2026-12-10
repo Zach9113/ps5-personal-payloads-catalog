@@ -30,16 +30,16 @@
       "name": "ps5-discord-ng",
       "description": "Native Discord enabler for Jailbroken PS5s",
       "filename": "ps5-discord-ng.elf",
-      "version": "26.12.9a-beta",
-      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.9a-beta/ps5-discord-ng.elf"
+      "version": "26.12.10a-beta",
+      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.10a-beta/ps5-discord-ng.elf"
     },
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.1.21.elf",
-      "version": "13.1.21",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.21/ps5upload-13.1.21.elf"
+      "filename": "ps5upload-13.1.24.elf",
+      "version": "13.1.24",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.24/ps5upload-13.1.24.elf"
     },
     {
       "id": "ps5-payload-dev-shsrv",
