@@ -66,6 +66,14 @@
       "url": "https://github.com/roieeedouek/torbox-ps5/releases/download/v1.2.1/torbox-ps5.elf"
     },
     {
+      "id": "tepaseointenso-miami-ytradio",
+      "name": "miami-ytradio",
+      "description": "Miami YTRadio: YouTube Music on the in-game radio of Miami Simulator, for jailbroken PS5. Works without any account (hobby project)",
+      "filename": "miami-ytradio.elf",
+      "version": "2.0",
+      "url": "https://github.com/tepaseointenso/miami-ytradio/releases/download/v2.0/miami-ytradio.elf"
+    },
+    {
       "id": "zizc3-vi-patch",
       "name": "VI-Patch",
       "description": "VI patches for PS5",
