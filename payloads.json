@@ -34,6 +34,14 @@
       "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.10b-beta/ps5-discord-ng.elf"
     },
     {
+      "id": "imanrep-nba2k27-roster-updater",
+      "name": "nba2k27-roster-updater",
+      "description": "NBA2K27 Roster Updater [PPSA35889]",
+      "filename": "2k27roster.elf",
+      "version": "1.0",
+      "url": "https://github.com/imanrep/nba2k27-roster-updater/releases/download/1.0/2k27roster.elf"
+    },
+    {
       "id": "lilpez-lpz-framegen",
       "name": "LPZ-Framegen",
       "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
@@ -45,9 +53,9 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.1.32.elf",
-      "version": "13.1.32",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.32/ps5upload-13.1.32.elf"
+      "filename": "ps5upload-13.1.33.elf",
+      "version": "13.1.33",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.33/ps5upload-13.1.33.elf"
     },
     {
       "id": "ps5-payload-dev-shsrv",
