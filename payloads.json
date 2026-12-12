@@ -34,6 +34,14 @@
       "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.10b-beta/ps5-discord-ng.elf"
     },
     {
+      "id": "lilpez-lpz-framegen",
+      "name": "LPZ-Framegen",
+      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
+      "filename": "lpz_framegen.elf",
+      "version": "1.3.6",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf"
+    },
+    {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
