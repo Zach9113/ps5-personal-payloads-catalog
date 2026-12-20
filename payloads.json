@@ -50,6 +50,14 @@
       "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf"
     },
     {
+      "id": "maksio2019-ps5-spotify-card",
+      "name": "ps5-spotify-card",
+      "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
+      "filename": "spotify-card.elf",
+      "version": "0.1.1-beta",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.1.1-beta/spotify-card.elf"
+    },
+    {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
