@@ -54,16 +54,16 @@
       "name": "ps5-spotify-card",
       "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
       "filename": "spotify-card.elf",
-      "version": "0.1.1-beta",
-      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.1.1-beta/spotify-card.elf"
+      "version": "0.2.1",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.2.1/spotify-card.elf"
     },
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.1.52.elf",
-      "version": "13.1.52",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/ps5upload-13.1.52.elf"
+      "filename": "ps5upload-13.1.57.elf",
+      "version": "13.1.57",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf"
     },
     {
       "id": "ps5-payload-dev-shsrv",
