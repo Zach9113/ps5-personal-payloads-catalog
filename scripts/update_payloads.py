@@ -99,6 +99,8 @@ def build_entry(owner: str, repo: str) -> dict | None:
     assets = [
         a for a in release.get("assets", [])
         if a.get("name", "").lower().endswith(EXTENSIONS)
+        # zach: this PS5 is on FW 13.60; skip builds made only for firmware 14.x (kstuff-14xx.elf)
+        and "14xx" not in a.get("name", "").lower()
     ]
     asset = next(
         (a for a in assets if "ps5" in a.get("name", "").lower()),
